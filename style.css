@@ -1,0 +1,56 @@
+body{
+    text-align:center;
+    color:#000000;
+    text-shadow: 0.4px 0.4px rgb(138, 128, 128);
+}
+
+.bg{
+      /* background: #030303; */
+background: linear-gradient(90deg,rgba(3, 3, 3, 1) 0%, rgba(59, 112, 112, 1) 50%, rgba(31, 29, 29, 1) 100%, rgba(237, 221, 83, 1) 100%);
+}
+
+.btn{
+    height:200px;
+    width:200px;
+    border:3px solid #000000;
+    box-shadow:8px 8px 5px rgb(6, 6, 6) ;
+    border-radius:20%;
+    margin:2rem;
+}
+
+.btn-container{
+    display:flex;
+    justify-content: center;
+}
+
+.red{
+    background-color: #d14127;
+}
+
+.yellow{
+    background-color: #d3d321;
+}
+
+.green{
+    background-color:#2bd759;
+}
+
+.purple{
+    background-color: #27b7e7;
+}
+
+.flash{
+    background-color: white;
+}
+
+.userflash{
+    background-color: rgb(29, 31, 29);
+}
+
+h1{
+    font-size: 3rem;
+}
+#highest-score{
+    font-size:2rem;
+    font-weight: 700;
+}
